@@ -61,5 +61,5 @@ group :development, :test do
   gem "web-console"
 end
 group :production do
-  gem "pg", "~> 1.5"
+  gem "pg", "~> 1.7"
 end
